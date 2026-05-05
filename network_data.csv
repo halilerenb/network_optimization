@@ -1,0 +1,12 @@
+source,target,distance_km,cost_tl,toll_tl,duration_hours
+Istanbul,Bursa,244,4200,1056,3.1
+Istanbul,Ankara,450,6600,710,5.3
+Bursa,Izmir,375,5300,380,4.7
+Bursa,Ankara,400,5600,400,5.0
+Ankara,Konya,260,3700,280,3.1
+Ankara,Kayseri,340,4700,300,4.3
+Izmir,Antalya,480,6700,450,6.0
+Konya,Antalya,305,4300,300,3.8
+Konya,Kayseri,230,3250,250,2.9
+Kayseri,Adana,335,4700,300,4.2
+Antalya,Adana,560,7800,500,7.5
